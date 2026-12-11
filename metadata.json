@@ -1,0 +1,6 @@
+{
+  "name": "Room Categories & Tariff — Direct Booking",
+  "description": "Responsive mobile-app-style room listing cards with photo galleries, automatic tariff and extra bed calculation, UPI payment option, and WhatsApp booking forwarding.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
